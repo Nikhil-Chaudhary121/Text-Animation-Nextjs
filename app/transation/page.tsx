@@ -4,7 +4,7 @@ import Footer from './components/Footer'
 
 const page = () => {
   return (
-    <div>
+    <div className=' w-screen h-screen bg-[#fefae0]'>
         <Navbar/>
         main Page
         <Footer/>
